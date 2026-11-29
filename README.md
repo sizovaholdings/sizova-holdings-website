@@ -108,3 +108,304 @@ Official corporate website of SIZOVA HOLDINGS PRIVATE LIMITED
 
 </body>
 </html>
+/* ==============================
+   SIZOVA HOLDINGS CORPORATE SITE
+   ============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --blue: #1739b7;
+    --dark-blue: #09183d;
+    --purple: #7225bb;
+    --light: #f5f7fc;
+    --white: #ffffff;
+    --text: #222b3b;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text);
+    background: var(--white);
+    line-height: 1.7;
+}
+
+/* HEADER */
+
+.header {
+    text-align: center;
+    padding: 30px 15px;
+    background: white;
+}
+
+.logo {
+    font-size: 38px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: var(--blue);
+}
+
+.logo span {
+    color: var(--purple);
+}
+
+.tagline {
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: #65708b;
+    margin-top: 5px;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    background: var(--dark-blue);
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 15px;
+    gap: 10px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 10px 16px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background: var(--purple);
+    border-radius: 5px;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 480px;
+    padding: 100px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    background: linear-gradient(120deg, #102c8b, #6422aa);
+}
+
+.hero h1 {
+    font-size: 50px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.hero h2 {
+    font-size: 24px;
+    margin: 10px 0;
+    font-weight: 600;
+}
+
+.hero p {
+    margin: 20px 0;
+    font-size: 17px;
+}
+
+/* BUTTON */
+
+.btn {
+    display: inline-block;
+    background: white;
+    color: var(--blue);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 14px 28px;
+    border-radius: 5px;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #e7eaff;
+    transform: translateY(-2px);
+}
+
+/* ABOUT */
+
+.about {
+    max-width: 1000px;
+    margin: auto;
+    padding: 80px 25px;
+    text-align: center;
+}
+
+.about h2,
+.businesses h2,
+.contact h2 {
+    font-size: 32px;
+    color: var(--blue);
+    margin-bottom: 20px;
+    font-weight: 900;
+}
+
+.about p {
+    font-size: 17px;
+    color: #566176;
+}
+
+/* BUSINESSES */
+
+.businesses {
+    background: var(--light);
+    padding: 80px 25px;
+    text-align: center;
+}
+
+.section-text {
+    margin-bottom: 35px;
+    color: #69758c;
+}
+
+.business-grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.business-card {
+    background: white;
+    text-align: left;
+    padding: 35px 28px;
+    text-decoration: none;
+    color: var(--text);
+    border-radius: 10px;
+    border-bottom: 4px solid var(--purple);
+    box-shadow: 0 5px 20px rgba(20, 35, 80, 0.06);
+    transition: 0.3s;
+}
+
+.business-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(30, 50, 110, 0.12);
+}
+
+.business-card h3 {
+    color: var(--blue);
+    font-size: 19px;
+    margin-bottom: 12px;
+    font-weight: 900;
+}
+
+.business-card p {
+    color: #667086;
+    min-height: 65px;
+}
+
+.business-card span {
+    display: inline-block;
+    color: var(--purple);
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 18px;
+}
+
+/* CONTACT */
+
+.contact {
+    padding: 80px 20px;
+    text-align: center;
+    background: white;
+}
+
+.contact p {
+    margin: 12px 0;
+}
+
+.contact .btn {
+    background: #1b9d67;
+    color: white;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--dark-blue);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.footer-logo {
+    font-size: 25px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    color: #a7b9ff;
+}
+
+footer p {
+    font-size: 12px;
+    color: #d3d9ed;
+    margin: 8px 0;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 900px) {
+    .business-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+}
+
+@media (max-width: 600px) {
+    .business-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .logo {
+        font-size: 28px;
+    }
+
+    .tagline {
+        letter-spacing: 2px;
+        font-size: 10px;
+    }
+
+    .hero {
+        padding: 75px 18px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero h2 {
+        font-size: 19px;
+    }
+
+    .about,
+    .businesses,
+    .contact {
+        padding: 55px 20px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+        padding: 8px;
+    }
+}
