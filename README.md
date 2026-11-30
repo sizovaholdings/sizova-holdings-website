@@ -1,1 +1,3 @@
-
+- index.html : page content
+- style.css  : site design and responsive styling
+- script.js  : mobile navigation
