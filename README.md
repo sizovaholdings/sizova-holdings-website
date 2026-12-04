@@ -23,7 +23,7 @@ Our mission is to provide quality services through professionalism, innovation, 
 | SIZOVA HOTELS | Hospitality and Accommodation |
 | SIZOVA LOGISTICS | Cargo Transportation and Logistics |
 | SIZOVA INFRACORP | Construction and Infrastructure |
-| SIZOVA AGRO-MARINE | Fisheries, Agro products and Seafood Trading |
+| SIZOVA AGRO-MARINE | Fisheries and Agro Products and Seafood Trading |
 | SIZOVA CATERING | Catering and Food Services |
 | SIZOVA TRADELINK | General Trading and Distribution |
 
@@ -33,7 +33,7 @@ Our mission is to provide quality services through professionalism, innovation, 
 - Hotel bookings and accommodation services
 - Sea freight and inter-island cargo transportation
 - Construction and infrastructure development
-- Seafood processing, Fish and Agro products trading, and export
+- Seafood processing, fish and Agro Products trading, and export
 - Catering and food services
 - Wholesale, retail, and general trading
 
