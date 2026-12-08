@@ -1,1 +1,298 @@
+/* GENERAL SETTINGS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #18213b;
+  background: #ffffff;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  background: white;
+  border-bottom: 1px solid #eeeeF5;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #292b70;
+  line-height: 1.2;
+}
+
+.logo span {
+  color: #2878e8;
+}
+
+.logo small {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #777;
+}
+
+.navigation {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+}
+
+.navigation a {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.navigation a:hover {
+  color: #7950d8;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.hero {
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  padding: 80px 7%;
+  background: linear-gradient(
+    120deg,
+    #f2f7ff,
+    #f8f3ff
+  );
+}
+
+.hero-content {
+  max-width: 750px;
+}
+
+.eyebrow {
+  color: #7351d3;
+  font-weight: bold;
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.15;
+  margin-bottom: 25px;
+  color: #20245e;
+}
+
+.hero-content > p:not(.eyebrow) {
+  font-size: 17px;
+  max-width: 620px;
+  color: #5b6174;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: linear-gradient(
+    90deg,
+    #2878e8,
+    #7950d8
+  );
+  color: white;
+  padding: 14px 25px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.section {
+  padding: 85px 7%;
+  text-align: center;
+}
+
+.section h2,
+.contact-section h2 {
+  font-size: 34px;
+  color: #20245e;
+  margin-bottom: 20px;
+}
+
+.section-text {
+  max-width: 750px;
+  margin: 0 auto 35px;
+  color: #666d80;
+}
+
+.businesses {
+  background: #f8f9fc;
+}
+
+.business-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 45px;
+}
+
+.business-card {
+  background: white;
+  border: 1px solid #e9eaf2;
+  border-radius: 12px;
+  padding: 32px 25px;
+  text-align: left;
+  transition: 0.2s;
+}
+
+.business-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px #20245e12;
+}
+
+.card-icon {
+  font-size: 35px;
+  color: #7351d3;
+  margin-bottom: 15px;
+}
+
+.business-card h3 {
+  color: #292b70;
+  font-size: 17px;
+  margin-bottom: 12px;
+}
+
+.business-card p {
+  color: #666d80;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.business-card a {
+  color: #2878e8;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.contact-section {
+  padding: 85px 7%;
+  text-align: center;
+}
+
+.contact-details {
+  margin: 30px auto 0;
+  max-width: 600px;
+}
+
+.contact-details p {
+  margin-bottom: 15px;
+}
+
+.contact-details .btn {
+  margin-top: 20px;
+}
+
+.contact-details a:not(.btn) {
+  color: #2878e8;
+}
+
+.footer {
+  background: #20245e;
+  color: white;
+  text-align: center;
+  padding: 35px 7%;
+  font-size: 12px;
+}
+
+.footer p {
+  margin-bottom: 10px;
+}
+
+.footer p:first-child {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* MOBILE DESIGN */
+@media (max-width: 800px) {
+  .header {
+    padding: 18px 5%;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .navigation {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: white;
+    padding: 20px 5%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    box-shadow: 0 8px 15px #00000010;
+  }
+
+  .navigation.open {
+    display: flex;
+  }
+
+  .business-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero {
+    min-height: 450px;
+  }
+}
+
+@media (max-width: 520px) {
+  .business-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section,
+  .contact-section {
+    padding: 60px 6%;
+  }
+
+  .section h2,
+  .contact-section h2 {
+    font-size: 28px;
+  }
+
+  .hero {
+    padding: 65px 6%;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+}
 
