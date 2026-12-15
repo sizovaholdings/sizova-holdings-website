@@ -542,7 +542,9 @@ footer p {
    target="_blank">
    WhatsApp Us
 </a>
-
+<script src="js/script.js"></script>
+</body>
+</html>
 </body>
 </html>
 
