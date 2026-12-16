@@ -1,550 +1,223 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>SIZOVA HOLDINGS PRIVATE LIMITED | Maldives</title>
+  <title>SIZOVA HOLDINGS | Maldives</title>
 
-<meta name="description" content="SIZOVA HOLDINGS PRIVATE LIMITED - Real Estate, Logistics, Construction, Tourism, Trading and Agro-Marine Businesses in Maldives.">
+  <meta name="description"
+    content="SIZOVA HOLDINGS PRIVATE LIMITED - Logistics, tourism, construction, trading and marine services in the Maldives.">
 
-<style>
-
-/* GENERAL SETTINGS */
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    background: #ffffff;
-    color: #222;
-    line-height: 1.6;
-}
-
-:root {
-    --blue: #0756a5;
-    --purple: #7136a8;
-    --dark: #14243b;
-}
-
-/* HEADER */
-
-header {
-    background: #ffffff;
-    padding: 15px 6%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 3px solid var(--purple);
-    position: sticky;
-    top: 0;
-    z-index: 100;
-}
-
-.logo h2 {
-    color: var(--blue);
-    font-size: 27px;
-    font-weight: 900;
-}
-
-.logo span {
-    color: var(--purple);
-}
-
-.logo p {
-    font-size: 11px;
-    font-weight: bold;
-    letter-spacing: 2px;
-}
-
-nav a {
-    text-decoration: none;
-    color: var(--dark);
-    margin-left: 22px;
-    font-size: 14px;
-    font-weight: bold;
-}
-
-nav a:hover {
-    color: var(--purple);
-}
-
-/* HERO SECTION */
-
-.hero {
-    min-height: 490px;
-    background: linear-gradient(
-        110deg,
-        rgba(5,55,115,0.94),
-        rgba(91,35,145,0.91)
-    );
-    color: white;
-    display: flex;
-    align-items: center;
-    padding: 70px 8%;
-}
-
-.hero-content {
-    max-width: 750px;
-}
-
-.hero h1 {
-    font-size: 43px;
-    line-height: 1.2;
-    margin-bottom: 20px;
-    font-weight: 900;
-}
-
-.hero p {
-    font-size: 18px;
-    margin-bottom: 28px;
-}
-
-.btn {
-    display: inline-block;
-    background: white;
-    color: var(--blue);
-    padding: 13px 27px;
-    border-radius: 5px;
-    text-decoration: none;
-    font-weight: bold;
-    margin: 5px;
-}
-
-.btn:hover {
-    background: #e9e5f5;
-}
-
-.btn-purple {
-    background: var(--purple);
-    color: white;
-}
-
-/* SECTIONS */
-
-section {
-    padding: 65px 7%;
-}
-
-.section-title {
-    text-align: center;
-    margin-bottom: 35px;
-}
-
-.section-title h2 {
-    color: var(--blue);
-    font-size: 30px;
-    font-weight: 900;
-}
-
-.section-title p {
-    color: #666;
-    margin-top: 8px;
-}
-
-/* ABOUT */
-
-.about {
-    max-width: 1000px;
-    margin: auto;
-    text-align: center;
-    font-size: 16px;
-}
-
-/* BUSINESS DIVISIONS */
-
-.business {
-    background: #f5f7fb;
-}
-
-.business-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
-}
-
-.business-card {
-    background: white;
-    padding: 28px 22px;
-    border-radius: 9px;
-    border-bottom: 4px solid var(--blue);
-    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
-    transition: 0.3s;
-}
-
-.business-card:hover {
-    transform: translateY(-5px);
-    border-bottom-color: var(--purple);
-}
-
-.business-card h3 {
-    color: var(--blue);
-    font-size: 19px;
-    margin-bottom: 10px;
-}
-
-.business-card p {
-    color: #666;
-    font-size: 14px;
-}
-
-/* SERVICES */
-
-.services-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    text-align: center;
-}
-
-.service {
-    padding: 20px;
-    background: #f7f7fa;
-    border-radius: 7px;
-    font-weight: bold;
-    color: var(--dark);
-}
-
-/* CONTACT */
-
-.contact {
-    background: linear-gradient(110deg, #0756a5, #7136a8);
-    color: white;
-    text-align: center;
-}
-
-.contact h2 {
-    font-size: 30px;
-    margin-bottom: 20px;
-}
-
-.contact p {
-    margin: 8px;
-}
-
-/* FOOTER */
-
-footer {
-    background: #101d31;
-    color: white;
-    text-align: center;
-    padding: 30px 15px;
-}
-
-.footer-businesses {
-    color: #c6b1e8;
-    font-size: 13px;
-    margin: 15px auto;
-    max-width: 900px;
-}
-
-footer p {
-    font-size: 13px;
-    margin-top: 8px;
-}
-
-/* WHATSAPP */
-
-.whatsapp {
-    position: fixed;
-    right: 22px;
-    bottom: 22px;
-    background: #20bd5a;
-    color: white;
-    padding: 13px 20px;
-    border-radius: 30px;
-    text-decoration: none;
-    font-weight: bold;
-    z-index: 200;
-}
-
-/* MOBILE RESPONSIVE */
-
-@media(max-width: 768px) {
-
-    header {
-        flex-direction: column;
-        gap: 12px;
-    }
-
-    nav {
-        text-align: center;
-    }
-
-    nav a {
-        display: inline-block;
-        margin: 5px 8px;
-        font-size: 12px;
-    }
-
-    .hero h1 {
-        font-size: 32px;
-    }
-
-    .business-grid,
-    .services-grid {
-        grid-template-columns: 1fr;
-    }
-
-    section {
-        padding: 45px 6%;
-    }
-}
-
-</style>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-<!-- HEADER -->
+  <!-- HEADER -->
+  <header class="header">
+    <a href="#home" class="logo">
+      <span>SIZOVA</span> HOLDINGS
+      <small>PRIVATE LIMITED</small>
+    </a>
 
-<header>
+    <button class="menu-toggle"
+      aria-label="Toggle navigation"
+      aria-expanded="false">
+      ☰
+    </button>
 
-    <div class="logo">
-        <h2>SIZOVA <span>HOLDINGS</span></h2>
-        <p>PRIVATE LIMITED</p>
-    </div>
-
-    <nav>
-        <a href="#home">HOME</a>
-        <a href="#about">ABOUT</a>
-        <a href="#business">BUSINESSES</a>
-        <a href="#services">SERVICES</a>
-        <a href="#contact">CONTACT</a>
+    <nav class="navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#businesses">Our Businesses</a>
+      <a href="#contact">Contact</a>
     </nav>
+  </header>
 
-</header>
+  <main>
 
-<!-- HERO -->
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">YOUR TRUSTED BUSINESS PARTNER</p>
 
-<div class="hero" id="home">
-
-    <div class="hero-content">
-
-        <h1>BUILDING OPPORTUNITIES.<br>
-        CONNECTING BUSINESSES.</h1>
+        <h1>
+          Building Opportunities.<br>
+          Connecting the Maldives.
+        </h1>
 
         <p>
-        SIZOVA HOLDINGS PRIVATE LIMITED is a
-        diversified business group in the Maldives,
-        delivering services across multiple industries
-        through innovation, reliability and commitment.
+          A diversified Maldivian company delivering
+          reliable services across logistics, tourism,
+          construction, marine industries and trading.
         </p>
 
-        <a href="#business" class="btn">OUR BUSINESSES</a>
-
-        <a href="#contact" class="btn btn-purple">
-        CONTACT US
+        <a href="#businesses" class="btn">
+          Explore Our Businesses
         </a>
+      </div>
+    </section>
 
-    </div>
+    <!-- ABOUT SECTION -->
+    <section class="section" id="about">
+      <p class="eyebrow">WHO WE ARE</p>
 
-</div>
+      <h2>About SIZOVA HOLDINGS</h2>
 
-<!-- ABOUT -->
+      <p class="section-text">
+        SIZOVA HOLDINGS PRIVATE LIMITED is a diversified
+        Maldivian business group focused on delivering
+        dependable services and building long-term
+        partnerships.
 
-<section id="about">
+        Our businesses operate across multiple industries,
+        supporting individuals, companies and communities
+        throughout the Maldives.
+      </p>
+    </section>
 
-    <div class="section-title">
-        <h2>ABOUT SIZOVA HOLDINGS</h2>
-        <p>Our Company. Our Vision. Our Future.</p>
-    </div>
+    <!-- BUSINESS SECTIONS -->
+    <section class="section businesses" id="businesses">
+      <p class="eyebrow">OUR BUSINESS GROUP</p>
 
-    <div class="about">
+      <h2>Our Businesses</h2>
 
-        <p>
-        SIZOVA HOLDINGS PRIVATE LIMITED is a
-        Maldives-based company with diversified
-        business interests in tourism, hospitality,
-        logistics, construction, infrastructure,
-        agro-fisheries, catering and general trading.
-        </p>
+      <p class="section-text">
+        Discover the businesses operating under
+        SIZOVA HOLDINGS.
+      </p>
 
-        <br>
+      <div class="business-grid">
 
-        <p>
-        Our objective is to develop sustainable business
-        opportunities, establish strong partnerships
-        and deliver quality services throughout the
-        Maldives and international markets.
-        </p>
+        <article class="business-card">
+          <div class="card-icon">✈</div>
+          <h3>SIZOVA JOURNEYS</h3>
+          <p>
+            Travel services, holiday packages,
+            resort bookings and Maldives experiences.
+          </p>
+          <a href="#contact">Enquire Now →</a>
+        </article>
 
-    </div>
+        <article class="business-card">
+          <div class="card-icon">⌂</div>
+          <h3>SIZOVA HOTELS</h3>
+          <p>
+            Hospitality, accommodation and
+            hotel management services.
+          </p>
+          <a href="#contact">Enquire Now →</a>
+        </article>
 
-</section>
+        <article class="business-card">
+          <div class="card-icon">▰</div>
+          <h3>SIZOVA LOGISTICS</h3>
+          <p>
+            Sea freight, cargo transportation
+            and island logistics solutions.
+          </p>
+          <a href="#contact">Enquire Now →</a>
+        </article>
 
-<!-- BUSINESS DIVISIONS -->
+        <article class="business-card">
+          <div class="card-icon">⌂</div>
+          <h3>SIZOVA INFRACORP</h3>
+          <p>
+            Construction, infrastructure,
+            engineering and fabrication services.
+          </p>
+          <a href="#contact">Enquire Now →</a>
+        </article>
 
-<section class="business" id="business">
+        <article class="business-card">
+          <div class="card-icon">≋</div>
+          <h3>SIZOVA AGRO-MARINE</h3>
+          <p>
+            Fisheries, agro produxts, seafood processing
+            and marine product trading.
+          </p>
+          <a href="#contact">Enquire Now →</a>
+        </article>
 
-    <div class="section-title">
-        <h2>OUR BUSINESS DIVISIONS</h2>
-        <p>One Group. Multiple Business Opportunities.</p>
-    </div>
+        <article class="business-card">
+          <div class="card-icon">♨</div>
+          <h3>SIZOVA CATERING</h3>
+          <p>
+            Catering, food supply and
+            hospitality support services.
+          </p>
+          <a href="#contact">Enquire Now →</a>
+        </article>
 
-    <div class="business-grid">
-
-        <div class="business-card">
-            <h3>SIZOVA JOURNEYS</h3>
-            <p>
-            Travel and tourism, holiday packages,
-            hotel bookings, resort packages and
-            Maldives island tours.
-            </p>
-        </div>
-
-        <div class="business-card">
-            <h3>SIZOVA HOTELS</h3>
-            <p>
-            Hospitality, accommodation,
-            hotel operations and tourism investments.
-            </p>
-        </div>
-
-        <div class="business-card">
-            <h3>SIZOVA LOGISTICS</h3>
-            <p>
-            Sea freight, cargo transportation,
-            inter-island logistics and marine services.
-            </p>
-        </div>
-
-        <div class="business-card">
-            <h3>SIZOVA INFRACORP</h3>
-            <p>
-            Construction, infrastructure development,
-            engineering and project management.
-            </p>
-        </div>
-
-        <div class="business-card">
-            <h3>SIZOVA AGRO-MARINE</h3>
-            <p>
-            Fisheries,agro products, seafood processing,
-            dried fish and frozen fish exports.
-            </p>
-        </div>
-
-        <div class="business-card">
-            <h3>SIZOVA CATERING</h3>
-            <p>
-            Food services, catering solutions
-            and institutional food supply.
-            </p>
-        </div>
-
-        <div class="business-card">
-            <h3>SIZOVA TRADELINK</h3>
-            <p>
+        <article class="business-card">
+          <div class="card-icon">⇄</div>
+          <h3>SIZOVA TRADELINK</h3>
+          <p>
             General trading, wholesale,
-            retail, import and export operations.
-            </p>
-        </div>
+            retail and product distribution.
+          </p>
+          <a href="#contact">Enquire Now →</a>
+        </article>
 
-    </div>
+      </div>
+    </section>
 
-</section>
+    <!-- CONTACT SECTION -->
+    <section class="contact-section" id="contact">
+      <p class="eyebrow">LET'S WORK TOGETHER</p>
 
-<!-- SERVICES -->
+      <h2>Contact SIZOVA HOLDINGS</h2>
 
-<section id="services">
+      <p>
+        Contact our team for business enquiries,
+        partnerships and service information.
+      </p>
 
-    <div class="section-title">
-        <h2>OUR CORE SERVICES</h2>
-        <p>Business solutions across different industries.</p>
-    </div>
+      <div class="contact-details">
+        <p><strong>Address:</strong> Sangu Hiyaa,
+          Henveiru, Malé, Maldives</p>
 
-    <div class="services-grid">
+        <p><strong>Phone:</strong>
+          <a href="tel:+9607444146">+960 7444146</a>
+        </p>
 
-        <div class="service">Real Estate & Investments</div>
+        <p><strong>Email:</strong>
+          <a href="mailto:info@sizovaholdings.com">
+            info@sizovaholdings.com
+          </a>
+        </p>
 
-        <div class="service">Marine & Cargo Logistics</div>
+        <a class="btn"
+          href="https://wa.me/9607444146"
+          target="_blank"
+          rel="noopener">
+          Send WhatsApp Enquiry
+        </a>
+      </div>
+    </section>
 
-        <div class="service">Construction & Fabrication</div>
+  </main>
 
-        <div class="service">Travel & Tourism</div>
-
-        <div class="service">Import & Export</div>
-
-        <div class="service">Agro-Fisheries & Seafood</div>
-
-    </div>
-
-</section>
-
-<!-- CONTACT -->
-
-<section class="contact" id="contact">
-
-    <h2>CONTACT SIZOVA HOLDINGS</h2>
-
-    <p><strong>SIZOVA HOLDINGS PRIVATE LIMITED</strong></p>
-
-    <p>Sangu Hiyaa, Henveiru</p>
-
-    <p>Ground Floor, Ameer Ahmed Magu, Malé, Maldives</p>
-
-    <p>Phone / WhatsApp: +960 7444146</p>
-
-    <p>Email: info@sizovaholdings.com</p>
-
-    <p>Website: www.sizovaholdings.com</p>
-
-    <br>
-
-    <a class="btn"
-       href="https://wa.me/9607444146"
-       target="_blank">
-       SEND WHATSAPP ENQUIRY
-    </a>
-
-    <a class="btn btn-purple"
-       href="mailto:info@sizovaholdings.com">
-       SEND EMAIL
-    </a>
-
-</section>
-
-<!-- FOOTER -->
-
-<footer>
-
-    <h2>SIZOVA HOLDINGS</h2>
-
-    <p>PRIVATE LIMITED | MALDIVES</p>
-
-    <div class="footer-businesses">
-        SIZOVA JOURNEYS |
-        SIZOVA HOTELS |
-        SIZOVA LOGISTICS |
-        SIZOVA INFRACORP |
-        SIZOVA AGRO-MARINE |
-        SIZOVA CATERING |
-        SIZOVA TRADELINK
-    </div>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>SIZOVA HOLDINGS PRIVATE LIMITED</p>
 
     <p>
-    © 2026 SIZOVA HOLDINGS PRIVATE LIMITED.
-    All Rights Reserved.
+      SIZOVA JOURNEYS | SIZOVA HOTELS |
+      SIZOVA LOGISTICS | SIZOVA INFRACORP
     </p>
 
-</footer>
+    <p>
+      SIZOVA AGRO-MARINE | SIZOVA CATERING |
+      SIZOVA TRADELINK
+    </p>
 
-<!-- WHATSAPP FLOATING BUTTON -->
+    <p>© <span id="year"></span> SIZOVA HOLDINGS.
+      All rights reserved.</p>
+  </footer>
 
-<a class="whatsapp"
-   href="https://wa.me/9607444146"
-   target="_blank">
-   WhatsApp Us
-</a>
-<script src="js/script.js"></script>
+  <script src="js/script.js"></script>
+
 </body>
 </html>
-</body>
-</html>
-
